@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>森的免费教育资源小站</title>
+<style>
+:root{--blue:#2457a6;--light:#eef5ff;--ink:#243247;--muted:#617086}
+*{box-sizing:border-box}body{margin:0;font-family:"Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:#f6f8fc;line-height:1.7}
+header{background:linear-gradient(120deg,#173f7a,#3978c9);color:white;padding:42px 20px}
+.wrap{max-width:1050px;margin:auto;padding:0 18px}
+header h1{font-size:clamp(28px,5vw,42px);margin:0 0 8px}header p{max-width:760px;margin:0;color:#e8f1ff}
+nav{background:white;position:sticky;top:0;border-bottom:1px solid #e5eaf2;z-index:2}
+nav .wrap{display:flex;gap:22px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+a{color:#2457a6;text-decoration:none}nav a{font-weight:600}
+main{padding:26px 0 54px}.hero,.card{background:white;border:1px solid #e6ebf3;border-radius:16px;padding:22px;margin-bottom:18px;box-shadow:0 4px 18px #1b37600a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+h2{margin:0 0 12px;color:#1c477f}h3{margin:0 0 8px}
+.tag{display:inline-block;background:var(--light);color:var(--blue);padding:3px 10px;border-radius:20px;font-size:13px}
+button{border:0;background:#2457a6;color:white;padding:10px 16px;border-radius:9px;font-size:15px;cursor:pointer}
+input{padding:10px;border:1px solid #ccd6e5;border-radius:8px;width:100%;max-width:300px}
+.question{padding:14px;background:#f7f9fd;border-radius:10px;margin:12px 0}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:14px}
+.small{color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="tag">免费 · 简洁 · 易使用</span>
+<h1>森的免费教育资源小站</h1>
+<p>面向学习者的轻量教育资源平台，整理学习方法、数字化学习工具与幼儿中文拼音练习。内容持续更新，帮助学习者更方便地找到合适的学习资源。</p>
+</div></header>
+<nav><div class="wrap">
+<a href="#about">网站介绍</a><a href="#resources">学习资源</a><a href="#pinyin">拼音练习</a><a href="#tools">数字工具</a><a href="#contact">反馈建议</a>
+</div></nav>
+<main class="wrap">
+<section class="hero" id="about">
+<h2>网站介绍</h2>
+<p>本网站尝试整合免费的网络资源、在线学习工具和自主设计的练习内容。网站采用静态网页形式制作，便于在浏览器中访问，也便于后续通过 GitHub Pages 免费发布。</p>
+<p class="small">建设目标：资源分类清楚、页面简单易读、内容可以持续补充。使用第三方资源时，请以其官方网站的规则和说明为准。</p>
+</section>
+<section class="card" id="resources">
+<h2>学习资源</h2><div class="grid">
+<div><h3>英语学习</h3><p>通过词汇积累、短文阅读、听力输入和情景口语练习，逐步提升英语综合应用能力。</p><a href="https://www.bbc.co.uk/learningenglish" target="_blank" rel="noopener">BBC Learning English ↗</a></div>
+<div><h3>编程学习</h3><p>从 HTML、CSS 和 JavaScript 入门，理解网页结构、样式与交互。</p><a href="https://developer.mozilla.org/zh-CN/docs/Learn" target="_blank" rel="noopener">MDN 学习资源 ↗</a></div>
+<div><h3>数字化学习</h3><p>合理使用文档、云盘、在线协作和人工智能工具，提高资料整理与学习效率。</p><a href="https://docs.github.com/zh/pages" target="_blank" rel="noopener">GitHub Pages 文档 ↗</a></div>
+</div></section>
+<section class="card" id="pinyin">
+<h2>幼儿中文拼音小练习</h2>
+<p>请选择正确答案，完成后点击“检查答案”。本练习用于认识声母、韵母和简单音节。</p>
+<div class="question"><b>1. 下列哪个是声母？</b><p><label><input type="radio" name="q1" value="a"> a</label></p><p><label><input type="radio" name="q1" value="b"> b</label></p><p><label><input type="radio" name="q1" value="c"> ai</label></p></div>
+<div class="question"><b>2. “m”和“ā”可以组成哪个音节？</b><p><label><input type="radio" name="q2" value="a"> mā</label></p><p><label><input type="radio" name="q2" value="b"> maī</label></p><p><label><input type="radio" name="q2" value="c"> am</label></p></div>
+<div class="question"><b>3. “á”是第几声？</b><p><label><input type="radio" name="q3" value="a"> 第一声</label></p><p><label><input type="radio" name="q3" value="b"> 第二声</label></p><p><label><input type="radio" name="q3" value="c"> 第四声</label></p></div>
+<button onclick="checkQuiz()">检查答案</button><p id="result" aria-live="polite"></p>
+</section>
+<section class="card" id="tools">
+<h2>常用数字工具</h2><div class="grid">
+<div><h3>在线词典</h3><p>辅助查阅词语和英语表达。</p><a href="https://www.xhzdian.com/english" target="_blank" rel="noopener">在线英汉词典 ↗</a></div>
+<div><h3>人工智能体验</h3><p>尝试使用提示词生成练习题，并检查生成内容是否准确、适龄。</p><a href="https://prompt.baidu.com/" target="_blank" rel="noopener">百度 Prompt 平台 ↗</a></div>
+<div><h3>代码托管与发布</h3><p>保存网页源文件并通过 GitHub Pages 发布。</p><a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div></section>
+<section class="card" id="contact">
+<h2>反馈建议</h2><p>如果发现链接失效、内容错误或有新的学习资源建议，可以将意见整理后补充到网站维护记录中。</p>
+<p class="small">维护者：王森（可按实际情况修改）｜页面版本：1.0</p>
+</section>
+</main>
+<footer>森的免费教育资源小站 · 学习资源仅作学习交流使用</footer>
+<script>
+function checkQuiz(){
+ const answers={q1:"b",q2:"a",q3:"b"};let score=0;
+ for(const k in answers){const v=document.querySelector('input[name="'+k+'"]:checked');if(v&&v.value===answers[k])score++;}
+ document.getElementById("result").textContent="你答对了 "+score+" / 3 题。"+(score===3?"全部正确，继续加油！":"再看一看拼音知识点，重新尝试吧。");
+}
+</script>
+</body></html>
